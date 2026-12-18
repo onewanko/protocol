@@ -1,0 +1,102 @@
+{
+  "purpose": "Synthetic public test data only. Each case starts from the same independent checkpoint. No signing authority.",
+  "now": 1797380000,
+  "accepts": [
+    "noCi5UH3GOmx8xjfsXIVumyzrwG_hNxAQ8aSb6yCK2s",
+    "hjgB1soijkVIKiXrrBSU7KzgBO9o847uxJLlpCz3pV4"
+  ],
+  "service": "hjgB1soijkVIKiXrrBSU7KzgBO9o847uxJLlpCz3pV4",
+  "secondPermission": {
+    "transferKeys": [
+      "BEIFoGgchU8n9XhyEMWvPedeVi5njeKYBrT2GrG38LffnpDfKPgqNC30Wq97C0R8TNSc8s_KO01MzRRkdsG34h0",
+      "BI7foqBsNGWO5n9oZuwaKkuhcrG5_iWx9FR7TM1ZvN7PWKmbYbxVkL9mwlh8oO9lt4Cdb-TmG2zknAO00WlWX4A",
+      "BOXyrNZTwL1Jl5TkbEjeZC5r_roeyDAYKfFmVD58OfvzLRe6bCmoAzzht8uEz-asCgrqd67_NYz4XOz73LeR8qU"
+    ],
+    "number": 7,
+    "before": "26xiaoTjzKQlhJf2N0gFElci-R4sQMnuhfuiKdg-taI",
+    "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+    "address": "https://second.example",
+    "start": 1797379200,
+    "end": 1798588800,
+    "signatures": [
+      {
+        "key": "BEIFoGgchU8n9XhyEMWvPedeVi5njeKYBrT2GrG38LffnpDfKPgqNC30Wq97C0R8TNSc8s_KO01MzRRkdsG34h0",
+        "signature": "bFceFpO2iPNpsJMwkUbnuLCljggwbNoQReZz7-jPwCYCa9g3iD7lvIjWU_zRFMSz5ZkHRo7H_TpE_sidRkNW4g"
+      },
+      {
+        "key": "BI7foqBsNGWO5n9oZuwaKkuhcrG5_iWx9FR7TM1ZvN7PWKmbYbxVkL9mwlh8oO9lt4Cdb-TmG2zknAO00WlWX4A",
+        "signature": "47ZpX4Nke90m6wYmgbFvZKR5wweQEEAEIHUiRWjzkTVLsOaomTPTtWZUReWagPlD-ZsAPFQ4AlmOpQAfP_tJLw"
+      }
+    ]
+  },
+  "rotation": {
+    "service": "hjgB1soijkVIKiXrrBSU7KzgBO9o847uxJLlpCz3pV4",
+    "generation": 1,
+    "before": "hjgB1soijkVIKiXrrBSU7KzgBO9o847uxJLlpCz3pV4",
+    "published": 1797380000,
+    "effective": 1799972000,
+    "keys": [
+      "BD7A4H1tjBFNi7kKlI4RGiuEloDPn76bguzWYUMPIFOQoUE_jURhZaP2OHZzw5TfKTXY_IwTMBqFlgotBuJfRjU",
+      "BEHlhvCXt5IV4Zy6wSTxJylp9eRVfZHWieOtKMA23lDW98GrBMmA-oB9fA9OefmYa7e2XHmDuwjLjJSQiZQ1NWo",
+      "BIU5aNO2Qd_2M0SXI0Ko_UTkBzPaz4gMbwK8U4UsrxJTvL5SChNWFhNlhcFjtb5vzdeweJEj7g9-e2iMXloZGRc"
+    ],
+    "outgoing": [
+      {
+        "key": "BI7foqBsNGWO5n9oZuwaKkuhcrG5_iWx9FR7TM1ZvN7PWKmbYbxVkL9mwlh8oO9lt4Cdb-TmG2zknAO00WlWX4A",
+        "signature": "NNAl-TIzvlI1-o6F_KUec7OASj978MSRmNvHo_bD2s1QnQQcfWEUEl8AwivTpIegfUQ3QPGdjuLRU8DTt9lQkA"
+      },
+      {
+        "key": "BOXyrNZTwL1Jl5TkbEjeZC5r_roeyDAYKfFmVD58OfvzLRe6bCmoAzzht8uEz-asCgrqd67_NYz4XOz73LeR8qU",
+        "signature": "1RU_Mjg2VGZcZ-6riEWHABYYnjiZNpViL9NJUY64OEpvSLscfkVdbAl0wpabpMlHvfNYyXLrmG1CZz8S-fomdA"
+      }
+    ],
+    "incoming": [
+      {
+        "key": "BD7A4H1tjBFNi7kKlI4RGiuEloDPn76bguzWYUMPIFOQoUE_jURhZaP2OHZzw5TfKTXY_IwTMBqFlgotBuJfRjU",
+        "signature": "gJAX2nQYPoHBcn74WmH2dW-qYkTB50EMN3fFOyMlZAVBZkn9ijHtuM-Ue4qmshsKtV--5a8jzObZdJdnhRhx9w"
+      },
+      {
+        "key": "BEHlhvCXt5IV4Zy6wSTxJylp9eRVfZHWieOtKMA23lDW98GrBMmA-oB9fA9OefmYa7e2XHmDuwjLjJSQiZQ1NWo",
+        "signature": "WzQQtWU1TAscYS_TZyVYojJJO2DC4hG9SxMYdg8EcFeZsUlXXUG20YkODH-5rvgHMlygM8DuHPgbZxSubXbXnQ"
+      },
+      {
+        "key": "BIU5aNO2Qd_2M0SXI0Ko_UTkBzPaz4gMbwK8U4UsrxJTvL5SChNWFhNlhcFjtb5vzdeweJEj7g9-e2iMXloZGRc",
+        "signature": "8vreL6V731t85IPdy_47SESag4zUtMh3UW6mIYD8sQvoYZ6dcM-hN1-gDZk4H2sUKgj_mF_o01JAV3UGaWwWdw"
+      }
+    ]
+  },
+  "stop": {
+    "service": "hjgB1soijkVIKiXrrBSU7KzgBO9o847uxJLlpCz3pV4",
+    "generation": 0,
+    "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+    "issued": 1797380001,
+    "signatures": [
+      {
+        "key": "BEIFoGgchU8n9XhyEMWvPedeVi5njeKYBrT2GrG38LffnpDfKPgqNC30Wq97C0R8TNSc8s_KO01MzRRkdsG34h0",
+        "signature": "cY1hKh_KboEq4uSfvkRHO6kFFiAJvMIeTbflnQFF3F-3JCQVwr-dxqb-X6WY5yv9loVW3BLZn61acx2y--f9xw"
+      },
+      {
+        "key": "BI7foqBsNGWO5n9oZuwaKkuhcrG5_iWx9FR7TM1ZvN7PWKmbYbxVkL9mwlh8oO9lt4Cdb-TmG2zknAO00WlWX4A",
+        "signature": "bKWaf02VgVZl0wPLmZMNhHVYkkdOm1JnGvlZ1Viqe5pGaKigf9eLzhU-9sIJAC6CAPyKcf9kH8_tgT_vkQBScQ"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "case": "Mix services",
+      "expected": "Replace only the permission on the good entry or good renewal in account-entry.json. Even with both services accepted and identical operator and number, reject at ACC-13 step 2."
+    },
+    {
+      "case": "Rotate",
+      "expected": "Two of three independent sources first list this rotation at published. The third is offline. At effective accept only generation 1 for new permissions, with the original service ID. A missing incoming signature fails verification. If the second listing is one second late, notice is insufficient."
+    },
+    {
+      "case": "Stop",
+      "expected": "One source lists this stop at issued while generation 0 is active. Apply it immediately to this operator for the second service only. One signature twice is insufficient. Keep a verified stop after rotation."
+    },
+    {
+      "case": "Late submission",
+      "expected": "With the rotation established, a fresh reader first sees the same generation 0 stop at effective. With no verified checkpoint for it and fewer than two listings before effective, disregard it. With two earlier listings, enforce it."
+    }
+  ]
+}

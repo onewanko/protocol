@@ -1,0 +1,1144 @@
+{
+  "about": "Examples for ACC-13 in 10-account-messages.md. The keys were made for these examples only. Every example stands by itself, at a world that has seen no permission yet.",
+  "world": "https://red-hill.example",
+  "accepts": [
+    "noCi5UH3GOmx8xjfsXIVumyzrwG_hNxAQ8aSb6yCK2s"
+  ],
+  "number": "cKJ5xdqZbbYvqabzTXNtN-OKk-ToxBvxrQyyylboBWY",
+  "now": 1797380000,
+  "examples": [
+    {
+      "what": "A good entry",
+      "accept": true,
+      "check": null,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.WlwObTbEMWwXTiREnijuScXUUpPO3bMbcVyOkUD-U7wpx2uxiJgKUNteIFFt7jXbE9ANcCTds5tuxIuAYH979Q",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "YJopaiV_wDas76L2jM0OMPZr8EqWgMkS9Ez8x0XCv8bVNCBuyiEkxAoSghHLWwVyj7EYtFBorFQieCUBlQ51yQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "FBBzZEoJCx3_jwdIUE0jK6puHPK04GemQuznfrhKgMY6pN1nJjc4-q6WMTKYS5o0m7EI1sFANVFzLAwCbx1duw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "Xz8CysLLUKwp16PU_xQ_UuW5BtkmmBjo1cF0RNRGVy0elXIS0Q-73H1j3RcccuGXq8gU5QB5OKo25C1MPMVWng"
+      }
+    },
+    {
+      "what": "Signed with the number of another connection",
+      "accept": false,
+      "check": 7,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.mAJql78eA0kgr55vdyN3ODnxEMF7j0lEywL1wfxYWsxnPfbMlHiqOwqZTMpKcTbERUwsnpV_NyyuwM0WBKLf7g",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "FM7PKPjwYY8QEh20121c-WVQgHsQng-_wP1fjMEHl1nvMzOpylAvRSUv0zOe9cgaWrFk-U7Pr9d9j9zLkSA0ZQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "rC1yINL9XbtgkDhZrWWFsMAplAp7xLa_K7wbuefOg6MzPm0-nt0XapdLZRmCYMsqo2xtHWMDw7UWSK9MUACZIQ"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "ORB1IqBsno9O1MC00wiBlSXdWVHE0XpixPMYk9Y2ztpreAmyDNGT3rxIrfFmG3pdVtxQYGWoy3t6z9gTx1S3hQ"
+      }
+    },
+    {
+      "what": "Signed for another world",
+      "accept": false,
+      "check": 7,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.glZBaBHpfaBZFs6PVEmiYnrcaGYK0bKsmqOIVJqQXvdgX4P8IWpQdKaG6z_mQFVIes55x5d9yWF_tOUIRpzjIw",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "ZRhg3jSMoEMzts9jXjuHXyJ15w3YQqF7B7VHldavXiRJXIUhkH6QAyqL41ONgzR3shVLF5nRaNXDHHoECZ565w"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "2ewELSA4Zr1fevSvgrEPCwdnaJbikqLuoYN1pOLGSb2kAomyayFGsUwRNPf8QZ3Z0p4SxQNHteaSs4nt_WMrEA"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "al-oSJJVCe69DGxIUkytV2mrnDsBBo-UqwTvxvVlBOIHG_ncEeCIeGFoL6XfSMJDUjQTC9ZMfMBZ1OzAQyPeeQ"
+      }
+    },
+    {
+      "what": "A confirmation for another world",
+      "accept": false,
+      "check": 4,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vYmx1ZS1sYWtlLmV4YW1wbGUiLCJrZXkiOiI0X3JYRU9DVXg5Wi11bDJfd2xMbWVpTlY4YmlVV0szamtqMnRMSTBtcHBZIiwiaWF0IjoxNzk3Mzc5OTAwLCJleHAiOjE3OTczODM1MDAsImp0aSI6ImE0YXljXzgwX09HZGE0Qk9fMW9fVjBldHBPcWlMeDFKd0I1UzNiZUhXMHMifQ.sG143HNTeoSVLS0KCrqKLvEeOa5soea6Harl3n0LJ4gCFJCwc6KOYRJFTkHF16CNnTOnZx_WMokkGppwT6JVkQ",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "yZE6QK-GvXE4GMT0BlQOZzM8KA7hFMObwCqIa5MTHayd0O4LJaycVlZ9_NoOY5cMgsfWTbrY1HcMO73kMAxdUg"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "vHgHVJBX0Re2c2OlWhsre_DRo0sAxWWcBe8biA-BKcnrSq4u2k0GsXxbFyZgbea7XDr_T43GCYKurEMx4pm8gw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "njKGT88_WbY-nTEt3tBFRiLpNqGtoahkyePNa8fRcJIKy4zyQbGyMnQVnPra-Ey6yXCWVQIpMm-Y6-5bAIYh4w"
+      }
+    },
+    {
+      "what": "The name was changed on the way",
+      "accept": false,
+      "check": 7,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robyn\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.WlwObTbEMWwXTiREnijuScXUUpPO3bMbcVyOkUD-U7wpx2uxiJgKUNteIFFt7jXbE9ANcCTds5tuxIuAYH979Q",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "YJopaiV_wDas76L2jM0OMPZr8EqWgMkS9Ez8x0XCv8bVNCBuyiEkxAoSghHLWwVyj7EYtFBorFQieCUBlQ51yQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "FBBzZEoJCx3_jwdIUE0jK6puHPK04GemQuznfrhKgMY6pN1nJjc4-q6WMTKYS5o0m7EI1sFANVFzLAwCbx1duw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "Xz8CysLLUKwp16PU_xQ_UuW5BtkmmBjo1cF0RNRGVy0elXIS0Q-73H1j3RcccuGXq8gU5QB5OKo25C1MPMVWng"
+      }
+    },
+    {
+      "what": "Someone else's confirmation, with the thief's own key",
+      "accept": false,
+      "check": 6,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.lD1fQCCiBtzTFBsbZBba2NPs0Fyj_6dir35k2GVMUm-krTbGpxM2ZJTaBMRC29b8TWjXoe2RmmO7OP2chUwOXA",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "3BxsdHgly5BoIkZoAZelsqMnS4P5MiSFaqraCN56GlwyXzMa6wD6zJ71uLamDzG0dr5vNkwK4HE0fhMDql2NZQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "LSR8cwYYH24AYWALz8Zmx5cFOdhAelwZc7pyknKfqsIS-xFDbAW7QKsjOK5k6FU8vlvPCe5T2tJPOR-O-PF8PQ"
+            }
+          ]
+        },
+        "key": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+        "signature": "26QXtlIWkkgdkDz03FA8dzlWMbo22yRmVQPwldQEUaz6dHupMaArXrfMWeeZ6bAJIYNuvd-btqTWm-a9jp0MvQ"
+      }
+    },
+    {
+      "what": "The thief puts their own key in the message of someone else",
+      "accept": false,
+      "check": 6,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.WlwObTbEMWwXTiREnijuScXUUpPO3bMbcVyOkUD-U7wpx2uxiJgKUNteIFFt7jXbE9ANcCTds5tuxIuAYH979Q",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "YJopaiV_wDas76L2jM0OMPZr8EqWgMkS9Ez8x0XCv8bVNCBuyiEkxAoSghHLWwVyj7EYtFBorFQieCUBlQ51yQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "FBBzZEoJCx3_jwdIUE0jK6puHPK04GemQuznfrhKgMY6pN1nJjc4-q6WMTKYS5o0m7EI1sFANVFzLAwCbx1duw"
+            }
+          ]
+        },
+        "key": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+        "signature": "Xz8CysLLUKwp16PU_xQ_UuW5BtkmmBjo1cF0RNRGVy0elXIS0Q-73H1j3RcccuGXq8gU5QB5OKo25C1MPMVWng"
+      }
+    },
+    {
+      "what": "The confirmation has run out",
+      "accept": false,
+      "check": 5,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzYzMDAsImV4cCI6MTc5NzM3OTkwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.METkt6UKDGRYrvIFEqtOisW03EW_FgjpKntBrbYkZZoYE3GoMe6DRzCEjaA2jSEUj0iZsnCtlTLSidFMRK8FFQ",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "odFzup4QBQ7t2PJXN4GXEvzOBp2-0voIkyTa-U7xT1E0QaFe0OhcJENZc6PzW6qFDuX_Zz9q6H403_yw-NyzPQ"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "syVSZXZ-qbE7kUPNzsNqv4jNzTcyL025KdrwfehKZs3-ZPTClJwtbMMRSdY034wuASO5NgyFbmu994C2ARgN0A"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "EJ1yi7k1Ll3GLeb3MHqa2PCpSP4ug33jlxBeOZjJ0zQx-JadmUfiZbsj2ebeXq64hVYqD377b-7VIgEQfmKB4A"
+      }
+    },
+    {
+      "what": "The confirmation lasts two hours",
+      "accept": false,
+      "check": 5,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4NzEwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.h7Wctgam1Fc2FQ2WsMjj6ITUGg5sqDw1kXq6VxogT7kssBGGik5IWAGjjdmpFg0tHpC8Pa8ZEDVGEyVvaIbbog",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "ZK7FoVUj2sAb96HVtb0bgHOyb_aiv-wwP3QRU_JgEcP4EyEc4KDTehfyjBJg0OO5ZMUDhVV9TDXAmo3HVjOlug"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "490yDLIh16HDfI7L_QiTHCxbtjRisy8qfJrd6K9k1mLvB6nB3go8YtjkSj343wzS8jjN0wOMAbg-8trpt28eUA"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "Aszu2qFXU1OIG_MY9RzBKYudTctjkU7n0ixiMvByrc_cJmw9wl00NXf_6efiqxkLK5KTwS1gY5vLGwhbu5qfOQ"
+      }
+    },
+    {
+      "what": "The confirmation starts in the future",
+      "accept": false,
+      "check": 5,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODAzMDAsImV4cCI6MTc5NzM4MzAwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.ZTf_KMJWvOMyZ8ThJ2toUlcLe9kRRMDGvmRkGzq0d1bzmjsALpyVnxW_mHH3cNvoKZpPQQPzqi-gZMCSMWQbTQ",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "tLUDfNZztonZBImvgPcvrzFjPgw0itsQYuvInnuhl1HcVIYpt_mNHs--C48TllvHJM-kRKvujyAyVu9_o4Pv1Q"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "8NkJbkTPd33SZnSduuv5ceHGwv--RKANk4ajRF0E26AqwaPIlm5ENFV0ZWrUlBtps2h2UOzTCu8-d7W2wtUuuw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "Nn0Z8elI9bA3TXbgMn9CJG1IGlFjRkWZyGOXEx3ex4FKSqr7sWHtv19DjrCAkV9fXlZgNMDHSh1wh8Vqo7Nomg"
+      }
+    },
+    {
+      "what": "A confirmation from someone who isn't the operator",
+      "accept": false,
+      "check": 3,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.ad9rA5HDjNXIyhk0EtqOZ8M2gJK2h3uZ1n4NW1CDgeeeDwVPMM-2KSDjizABV3Vg0JKY72noZPWnj2DPUzotyQ",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "2f8lbghvVkTHGA6feLbvOFiQI9Tm6uz2kc_AmQQese2aLL2FdwmtAB9ubUyvUEKeg5mKSAK3N68wHzWXZXlrsA"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "1HLcY3SOkaCHw_9epg3vWvn2lxzi2s3Wgbtz04hUlj6lF933YDrXLFm-jFUgpW75_zy7cRryzQ_WAu-TacTqnA"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "TvahvzyYh-HIRm_qOSEYD7GRwsf7yX-w1VyVVv_0mJcC7hWi6M8gCfaVTr1RAA4tJ0ttGR7akzM7qgG8pDCsVQ"
+      }
+    },
+    {
+      "what": "The confirmation says that it needs no signature",
+      "accept": false,
+      "check": 3,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6Im5vbmUifQ.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "HXPEm720iv7hVebvlS6YKjPKYVX3ebvSMZocMztCFwaN7L9aKnOK1YadZXcAjW81Y1E85TqXqvfJeTTNqszy2A"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "01KlfzGuyJxG61w7wZS6Q7zoAInuGdybLpM95rmmuhEnH0n2UsH9nrSH_tE9W72BlLYHqCb1HU2EDlBsp14j4Q"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "lQXvI9hWMIrUNL2XZV16wS2Hle7KlpeUr8515vGDCFIqoO22damrFHvX9jLXdCN69nMY2M20NZb2QIf3dWscRQ"
+      }
+    },
+    {
+      "what": "A signed text of another kind",
+      "accept": false,
+      "check": 3,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.gVjQDe4n9BNlsbhSX9JDLIPdPQJWHFzbV4h6pWODXIHNDiEN3kRLdZBhgxkzmSb-A-V9pfK7coK0lRQevuvd0A",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "tYkqP3kuZwp4C_soK64W9vMwscNu7OjqnjOLeIZpfO8g2iASP8FVPUFy3Zt8UrJyvWw-m7FqJtJa-CqhiqaRyg"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "nd0QQBAf0lTB0fm-wTt1lLLN1-rDkF9tySPEJDyQTVCKKnwyTor0NHfUYiqdjVP9xj2POkdJ4_Ge7hGN6ws3DA"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "WaefAKUD5_lP7_ji9PYQcj66DpbRwCmHl9F4_LNzhEjmHdV4HbvlPuCrbaPfW9dHEyS206-PfqP-9A_ya0TX4Q"
+      }
+    },
+    {
+      "what": "A service that this world doesn't accept",
+      "accept": false,
+      "check": 1,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJ2Q2JWVmp1YV9ud0NDanA5b2FhVnhVVEtLOUJ0VTlCTEE0U05hOWJLN2g4IiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.dOdj8XDVJogvR4JFE59KtOKjH1JZRRTQ8_8VighSQtmuZrKouIJdEYI87UAIQgA0S7z-PxWUwv1FMv_uJf16cw",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "T-8f0BqpPibePWqLCexnNAUeYDylBKto03h_jU0S9DcKpK8pL6lwYG_PN5gdruLUelElGlzT89f5w1GMTDJkNg"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "NgVfFB1CO0iYS1eItoQlTEe39sSNmBTBD_2zaHFuchLc6PpumxIkhjYyKnFAdRGr4CtLK_Bl1EkTETB3dLss7w"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "WpNHdun6ENiz1iGk8Ep1rH2mMUKvyxLw8PNWzPNVDFFy1BHoTy6m7E0Pa5E_xSUhsSZwy_K59dRRH6swIkNbIA"
+      }
+    },
+    {
+      "what": "A permission with one signature",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.SN9Xd2Em6kHYNAL00Fflpb55jmcVyxX2GA-uqj2My1KA1zKrENj5Sf7lTJW1UOK6BtBRR2ZPvxv4lBC-xb06Og",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "D74tK0Cz1H6Qm2VvL5eutOKQxMpsChBfBjTnkEjjWvUDOck12hmW8PTFbPNORxwyDVbBxC3ru_MuKgf-axMwTw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "6lDujn6FO7WbMkFitcxahxJJjeetHjPmVpp4ivHWsasGZ_knAG7mYG0B9Q6WlZTOWTAPf6zUqbAAYMnxh87QYw"
+      }
+    },
+    {
+      "what": "A permission with the same signature twice",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.XoHoJ9u1Eps_sbOCB5Q3DkjSXrR1nJWTmTBohLf1yevNuwgACCNuOVrxnw8f2ZALScpWX4WHWLHvO6uJj9Oh8w",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "RDELmC7mio98EkGv0GhI1X8_ZwdzVN-Qu_UqPnx5oJBkR86pgfbDMQqe-ohFfzD_NwBx_Bl9V-WfiaLenwMlng"
+            },
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "X8-BKE8GXCnF6LHrwXwfU1Kj2JX1P8NJ33bjsVrua0x4sRcbZekYHIFr2eRMfT08rehRWuA8gQNqA6-jFO5kFA"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "4RdvuUA63pVHJaTZhDUljDlkg9aCSipDXExmfQvWW_LSUzMeH7yKRlM07Omd_CIL1JJ2xxH1NCUBY6pgmy55sQ"
+      }
+    },
+    {
+      "what": "A permission signed by strangers",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.Ge-PQTih1t7Fff5onyD2-JrPbEMrG34mYW_3F_Pb7xX5-n-BeqHdMC_0Wy2_ebSDUw1pRaY4uEOVdCrpA0TjYw",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+              "signature": "2Bt4LmcePaAUqsDDYFJTX93T1ZWENVVFkUnAYUFvq9bnYFsdLQyNAuXvZqMucTB3LBEk-56BOSPYX5vBvCBdmA"
+            },
+            {
+              "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+              "signature": "VBgwMhsg6e916W1IbyRQybSM8KlO8F3WIh9k0GhKn_MWVvdDGGTUxBeg2x5pUgEgEzVALT-9XfD_Z-bHXx1RCQ"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "9oacQA_6TdiOoV8ytYVOiCB-mzPLE3xhsSO5R3zy-XvrjIHtkOe5F1SbUHvTQpby2qRRwlanzT6tOTjsO6qTXQ"
+      }
+    },
+    {
+      "what": "A permission of 15 days",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.FQvCm6SYgnwGEF1JWvgqLnD5yASh83Zj96vEp5kfl2aBLgBw0R4ZRB-uzC7wtdsv5sRibgYE27PjYppyxcHhzw",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798675200,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "7iCpZtPrQQYQ11F45jWsGDK2i2Bx6LCwozR_4TTme07soCP7nzih4yJWcnxbN4FxjTn5gAnW2nL2osA3jTpIFw"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "bKWNjo-vCPDB8V6uSq40SpfhkfSTyyZ28ifn-NHy5eJehoDa0VEh_E8jY_aIGgaMwfuoiAyyjov-vmXJh_zekg"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "0DNWdvuDdjGILvECzYz4SaeHcMxCvBjnoOjXmHPGjM_7jazjvf0dBbZ9XbAzJbTIvpsxz84yqpix794U3-Fahg"
+      }
+    },
+    {
+      "what": "A permission that has run out",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.kC3gpUudL3Ua_WAjhykxYcGFdLpv1jswtPSuUDvxP9pQ-z-KtqYma2MrJfxkJ1o_9JKizo4zEA7c5l0u9b4gVA",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1796084000,
+          "end": 1797293600,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "_FkAb5X_p295ywiv-JJn9qmflOA00hhqVl0iy_hlh1D-pV9Lqqg4kFA0bgnri-aiAnGve-lxgfL8fJ6_oTKE9g"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "rP3Xu74mgtbMPeZuP5Ubbt253sVVvZuWH3c0DAHYLbo6fQpHGhaNdkb8DVn65Buy4xSjoz1_Pvgr5f3Z8HzQ2g"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "iqReAPrsFG_ZyKCy1SRuf1zGmohtc60OuIJs2AaleYzdG0edR5HuNlaanRfaZlXwnvUq9oMOnIBJmknieH618Q"
+      }
+    },
+    {
+      "what": "The operator was changed after the holders signed",
+      "accept": false,
+      "check": 2,
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.WlwObTbEMWwXTiREnijuScXUUpPO3bMbcVyOkUD-U7wpx2uxiJgKUNteIFFt7jXbE9ANcCTds5tuxIuAYH979Q",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "Xz8CysLLUKwp16PU_xQ_UuW5BtkmmBjo1cF0RNRGVy0elXIS0Q-73H1j3RcccuGXq8gU5QB5OKo25C1MPMVWng"
+      }
+    },
+    {
+      "what": "A field twice in the passport",
+      "accept": false,
+      "check": "A field appears twice (BRG-30)",
+      "message": {
+        "type": "passport",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"name\":\"Kim\",\"device\":\"computer\"}",
+        "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.rnG5xEQv6WGUCpotOH33zk3kYmhRUutvCjWdHNXd2Q53qUinr5d9mHfSU0RkT2oXdx4yLaIdnT23D7HEY3S6pw",
+        "permission": {
+          "transferKeys": [
+            "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+            "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+            "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+          ],
+          "number": 7,
+          "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+          "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+          "address": "https://accounts.example",
+          "start": 1797379200,
+          "end": 1798588800,
+          "signatures": [
+            {
+              "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "signature": "x6iBJDVa1q8AM-h4bkMPNzkIVYnUJgsbqsIGCBTWbP-vGkMlrbxO6eQVa47P3YfHRJ6KK9CJg_SowUbItL_BQg"
+            },
+            {
+              "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "signature": "cuhkXqcGCpU4YV6nbHy255PrQQA-gW2IHB2LZW_2uKevnUWLrrH6C7EGYT1OLeX_r_26n4sLL7iH72Uf78izDg"
+            }
+          ]
+        },
+        "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+        "signature": "vDYGR5H1Y60EceazrD0ueYa4scnL6S4XuFA0mHVoDWXhRsIVhFLlvqFxh9OiY8vRCWiVRI3cAaR5t6NFyjIOUg"
+      }
+    }
+  ],
+  "renewal": {
+    "about": "Examples for MSG-54. The visit began with this service, player and key. `seen` is the newest permission that the world has seen.",
+    "visit": {
+      "iss": "noCi5UH3GOmx8xjfsXIVumyzrwG_hNxAQ8aSb6yCK2s",
+      "sub": "zbWTVfO6KTl3_AlF-4XxGCLUEsRcdSDHEhvSI09sH0g",
+      "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0"
+    },
+    "number": "GfyGZ2HABL316XiLE9azUcBa-zAUsYJa39JgsaDkgHo",
+    "now": 1797382700,
+    "examples": [
+      {
+        "what": "A good renewal",
+        "accept": true,
+        "check": null,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.hSezuSMvTFfihZTeVCSuOH1ArAjyZmxsiRqkItFoF5fa8_3woUFW71ZHA6wHTDk1a1s_nMPFtJU09wI9MU7e0A",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "1J4ByNqBiWgGnY6fXMNy0Lvh-RDy641sBwGgDKSHntV5L_U5i7wNYcWofG_aljh2gAcYQnZYwpokRaBTpfrmeg"
+        }
+      },
+      {
+        "what": "The message from the entrance again",
+        "accept": false,
+        "check": 7,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczNzk5MDAsImV4cCI6MTc5NzM4MzUwMCwianRpIjoiYTRheWNfODBfT0dkYTRCT18xb19WMGV0cE9xaUx4MUp3QjVTM2JlSFcwcyJ9.WlwObTbEMWwXTiREnijuScXUUpPO3bMbcVyOkUD-U7wpx2uxiJgKUNteIFFt7jXbE9ANcCTds5tuxIuAYH979Q",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "Xz8CysLLUKwp16PU_xQ_UuW5BtkmmBjo1cF0RNRGVy0elXIS0Q-73H1j3RcccuGXq8gU5QB5OKo25C1MPMVWng"
+        }
+      },
+      {
+        "what": "Signed with the number from the entrance",
+        "accept": false,
+        "check": 7,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.Dao5VSPukRmJCF8wfnRrfm2z0eTa7XJVDPPLLiMHR1iRNSZCCfnW8mQutL0VpkQIUriCq7zPC3Y7ncLhn24zgA",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "-1KRn3TXzidY-5UNPWSaqqbK9L83GIWPLmoFlGqWGI0MSau3Z6zzrNI1gc4tWnQtpxtxWT-bOFS8PxfQ1TIIqg"
+        }
+      },
+      {
+        "what": "Signed with the line for entering",
+        "accept": false,
+        "check": 7,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.784GthiHtc72lE8QEtfRIsWQVt7WcW24bWV7vTqkLt9H28VWuFq_q0U4QVfGQrudY_IIqXyJo2dXVw6PCCqbeQ",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "4akSN_R5gCAGt4Zttnb4GvS4hGaCB8kWd779HjwKZp0iPv8y09qHBQ360TYVr-5g6rGGn1qpXcbIPSQKdxXuQQ"
+        }
+      },
+      {
+        "what": "A new operator whose time overlaps with the time of the old one (IDN-36)",
+        "accept": false,
+        "check": 2,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6OCwic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.nLUw1OKt6vRU9HJe38v1hnicVBDG3UwpTR1nvM5ZGlUNZef7p7XebBkZ7lMNTVibYSOUeTiN28MpIb1zV4GV2g",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 8,
+            "before": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0",
+            "operator": "BGMcwa5vg4zoiG_fCU35aka0_C2p_2ZihGPlW00YlZ4yMI7XpcvZexRlUdqnhJvXsB9t5Ddx8vufWnJ0QcaqOIc",
+            "address": "https://new.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "-nPOg1_B_TjaFvy2dY9fvfabfoLLMBRaLod2vICTSx0C2Ony5WC0x1w1lkjenH_cHiyXamPBj087sVAlAHJSCg"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "Ox7BcN6ZA_XQbY7ZtOaAqX-tGPOhRy33YyfKWgz01xE4V7ivu9gvjy5wS5QMT2GZJoj7vblzi1RDzGHEZpLFWA"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "B10aJtiyXfnhvtgvS5qVcxbS5UVo-vaGatsMqyJNLruCmHAejLlrRWa7lA5AFmM_0jYIj2fhm0r6vYf1294Icw"
+        }
+      },
+      {
+        "what": "The old operator, after the world has seen the new one",
+        "accept": false,
+        "check": 2,
+        "seen": {
+          "number": 8,
+          "fingerprint": "IFRg2zYeUQFGyEdItvFM8OorK2WGTci92QIJvbuDwi0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.Kbyo28Ab0U8GKIEIHw0-0dZx2H9UfeoUzCpdaI-PmusmenJYOpuUJwCpxplVfeUrSxcAV37GgNGTGTaw5t1yYw",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "7-2hTeOV_qdw5hFUkJDb9eMVDsjeq3wn3Z4KvJpb33uDSGk7C987m37Gdk6MDcuOX8A0gSYEJJwVZNw8HK_LuA"
+        }
+      },
+      {
+        "what": "The new operator with the old permission",
+        "accept": false,
+        "check": 3,
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.tWG49ZpnbWY2MAF30dVPB32MjXmllmXQub8zkK5WhchyQYd2InkDRf1f8qGcQK25Z-m0wDZjXB_4ssbiR_6rWQ",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "xewZZArzPccDggJHRbwrgI1z5IOQt5_oSrkUbt9_L-pHyp_X5LUkr_JvwXXc6xe-Rz_WrZ-HrCPWq7CvGo5xcg"
+        }
+      },
+      {
+        "what": "Another player of the same service, everything else right",
+        "accept": false,
+        "check": "Not the player or key of this visit (MSG-54)",
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiamRLYTNabVM5d0J2VFE5WHZaNUdqV3pUSUJLLUxZSU5vN2J6YVpVdUZTRSIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6ImhhZGJyYnFjQzRVcWVfMHNhRXhTV3djV2xhNG9sN2wyZVNtS2l2UWRub2MiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.hVSaNVDwzJyAPvNZcJjKgWBeu0kN6XOOhc2Vb_AjIhltiZygK7cOlHnHguuvcW2Zv75eG086EgFiNMsXe6pPPA",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+          "signature": "mTCZ2T3ItnJj40VNK9_RNyKtg88Of_7VFtIIIEpfa_UoDAT6y7aY_CRSr_PSuhUcRM_aJ1SOyMhQojC_OTA-Fw"
+        }
+      },
+      {
+        "what": "The right player with another key",
+        "accept": false,
+        "check": "Not the player or key of this visit (MSG-54)",
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiemJXVFZmTzZLVGwzX0FsRi00WHhHQ0xVRXNSY2RTREhFaHZTSTA5c0gwZyIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6ImhhZGJyYnFjQzRVcWVfMHNhRXhTV3djV2xhNG9sN2wyZVNtS2l2UWRub2MiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.yUSNOSP-4Pc8EpJ5hhqP-Ktrnv4qYhN8kYo9ZeNq6NEIGFbH3-HBnEfvFnjWKFv29Dvv2bH-PfDJSSsbPWqhLQ",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BJm6TaOXiH-3qasG67wdxOMe7I4gHEk2yz41JT76g-4WDlonMIUaCnwWStdKz3z6sOsTZ4-1EMuBezOXK2anUNE",
+          "signature": "gK5rlDV6R1B_nsHPKffm_LPQ62Y-zsEvhEJapAg023JClVvYqkr_p0XG30D94t1Sywk2kt_S8rR2qpvVKnMysQ"
+        }
+      },
+      {
+        "what": "Another player's ID with the same key",
+        "accept": false,
+        "check": "Not the player or key of this visit (MSG-54)",
+        "seen": {
+          "number": 7,
+          "fingerprint": "aRLiUBi-qhFU7GiaUZrqRzm-wr04W4yIkLhMzNEikJ0"
+        },
+        "message": {
+          "type": "passport",
+          "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}",
+          "confirmation": "eyJ0eXAiOiJvbmV3YW5rby1jb25maXJtK2p3dCIsImFsZyI6IkVTMjU2In0.eyJpc3MiOiJub0NpNVVIM0dPbXg4eGpmc1hJVnVteXpyd0dfaE54QVE4YVNiNnlDSzJzIiwicGVybWlzc2lvbiI6Nywic3ViIjoiamRLYTNabVM5d0J2VFE5WHZaNUdqV3pUSUJLLUxZSU5vN2J6YVpVdUZTRSIsImF1ZCI6Imh0dHBzOi8vcmVkLWhpbGwuZXhhbXBsZSIsImtleSI6IjRfclhFT0NVeDlaLXVsMl93bExtZWlOVjhiaVVXSzNqa2oydExJMG1wcFkiLCJpYXQiOjE3OTczODI2OTAsImV4cCI6MTc5NzM4NjIwMCwianRpIjoiMUhOZU9pWmVGdTdnUDFseGk1dGRBd0djQjlpMnhSLVEyanBtYnV3VHF6VSJ9.GNl27-OzdOTQiV7BZQgOBrakOXlqtkDMg0f7bLfeF3YWkHXi_lmyUkuPR_mL2PL6-unmJJ0QY4PH0h9VCPAp5Q",
+          "permission": {
+            "transferKeys": [
+              "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+              "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+              "BG_0En8XEG0CJ_SjA_S4AKRj8pN9CBDXTBTwQzixJg4ERusuf3THs5sIcMwca5oXimZXGemvdZCMnpSFFLo9MiA"
+            ],
+            "number": 7,
+            "before": "_M_AuiHE7xl1Xer5ew8hK0cdYPEqDJmuI_WjFuK_gVA",
+            "operator": "BFh8MOdQX-K8cptZuw0wCWPisz_zzap8Fo14Qy8nBdMcw-tkBnPCzp0rTG9p2umf6YzGW1iRDUrcunpUktvNJGc",
+            "address": "https://accounts.example",
+            "start": 1797379200,
+            "end": 1798588800,
+            "signatures": [
+              {
+                "key": "BGD8c6pNU1j8ycd1bFBNzRgDB4vDPapWXE_IuKkuD-MaW0UG9J_bxhz0XPNMXTh5zb-DhQKDSrTzHguBKKuKqqw",
+                "signature": "EAM5Eazj2hoEXtGahGMKJwPYOYc1_M-s9uSJr9XnMRkaTmEJdlx0ZpxqSWMpOihWXCH8IZXSYAnYGPXjU2eLbw"
+              },
+              {
+                "key": "BColfj3qkFibddyayxuupob9Ramk9rtot1k8uEEZ7xJ_QqZC9-b9tE8EiR9aUglv2fjJvGe3aluOQDeXxq18jNg",
+                "signature": "gpEOcc6wYNRC83gqEZH9ksIQiCbKL2Cj3ToXcu6cAO3dRekSswP7QvdfTs-cr7cvIZaXrRRq96WZIdpEV39eHw"
+              }
+            ]
+          },
+          "key": "BCCleHJwNtfOJgxF2I2NFNyJ7Iko-1-J1NwEO3u7Vf-P8M8DYR6GSnuNwULnlkKGdPiBpnnHNLbnQbrCXywdfi0",
+          "signature": "qhYQ7X35cJfRkrYnR8jUz9on4VJ49DFzuaGL3U9uykhs4bshdHtfeVXwJRt87poSEqHXhI110g4dV4Kzx3OCVg"
+        }
+      }
+    ]
+  }
+}

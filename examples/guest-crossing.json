@@ -1,0 +1,211 @@
+{
+  "purpose": "Synthetic level 3 guest visit only. Never use these fixed values in a live visit.",
+  "origin": "https://guest.example",
+  "wire": "0.6",
+  "steps": [
+    {
+      "ms": 0,
+      "from": "player",
+      "to": "app",
+      "channel": "choice",
+      "value": "https://guest.example"
+    },
+    {
+      "ms": 10,
+      "from": "app",
+      "to": "B",
+      "channel": "http",
+      "value": "GET /bridge.json"
+    },
+    {
+      "ms": 20,
+      "from": "B",
+      "to": "app",
+      "channel": "http",
+      "value": {
+        "name": "Example garden",
+        "devices": [
+          "computer",
+          "phone"
+        ],
+        "age": "everyone",
+        "permissions": [],
+        "protocol": [
+          "0.6"
+        ],
+        "enter": "wss://guest.example/enter",
+        "accepts": {
+          "guests": true,
+          "accounts": []
+        },
+        "players": {
+          "now": 0,
+          "max": 50
+        }
+      }
+    },
+    {
+      "ms": 530,
+      "from": "player",
+      "to": "app",
+      "channel": "choice",
+      "value": "confirm"
+    },
+    {
+      "ms": 550,
+      "from": "app",
+      "to": "B",
+      "channel": "socket",
+      "value": {
+        "type": "enter",
+        "kind": "guest",
+        "passport": "{\"protocol\":\"0.6\",\"name\":\"Robin\",\"device\":\"computer\"}"
+      }
+    },
+    {
+      "ms": 560,
+      "from": "B",
+      "to": "app",
+      "channel": "socket",
+      "value": {
+        "type": "reserved",
+        "crossing": "q0Zt3mJt5m1yq3l0Jx9T4wq0Zt3mJt5m1yq3l0Jx9T4",
+        "ticket": "T1cK3tT1cK3tT1cK3tT1cK3tT1cK3tT1cK3tT1cK3t0",
+        "seconds": 60
+      }
+    },
+    {
+      "ms": 600,
+      "from": "pageB",
+      "to": "app",
+      "channel": "page",
+      "value": {
+        "onewanko": 1,
+        "type": "ready"
+      }
+    },
+    {
+      "ms": 610,
+      "from": "app",
+      "to": "pageB",
+      "channel": "page",
+      "value": {
+        "onewanko": 1,
+        "type": "hello",
+        "player": "Robin",
+        "device": "computer",
+        "ticket": "T1cK3tT1cK3tT1cK3tT1cK3tT1cK3tT1cK3tT1cK3t0"
+      }
+    },
+    {
+      "ms": 1560,
+      "from": "pageB",
+      "to": "app",
+      "channel": "page",
+      "value": {
+        "onewanko": 1,
+        "type": "loaded"
+      }
+    },
+    {
+      "ms": 1570,
+      "from": "app",
+      "to": "B",
+      "channel": "socket",
+      "value": {
+        "type": "arrive",
+        "crossing": "q0Zt3mJt5m1yq3l0Jx9T4wq0Zt3mJt5m1yq3l0Jx9T4",
+        "attempt": 1
+      }
+    },
+    {
+      "ms": 1580,
+      "from": "B",
+      "to": "app",
+      "channel": "socket",
+      "value": {
+        "type": "arrived",
+        "crossing": "q0Zt3mJt5m1yq3l0Jx9T4wq0Zt3mJt5m1yq3l0Jx9T4"
+      }
+    },
+    {
+      "ms": 1581,
+      "from": "app",
+      "to": "pageA",
+      "channel": "page",
+      "value": {
+        "onewanko": 1,
+        "type": "leaving"
+      }
+    },
+    {
+      "ms": 1600,
+      "from": "pageA",
+      "to": "app",
+      "channel": "page",
+      "value": {
+        "onewanko": 1,
+        "type": "left",
+        "message": "Visit ended"
+      }
+    },
+    {
+      "ms": 1601,
+      "from": "app",
+      "to": "A",
+      "channel": "socket",
+      "value": {
+        "type": "leave"
+      }
+    },
+    {
+      "ms": 6580,
+      "from": "app",
+      "to": "B",
+      "channel": "socket",
+      "value": {
+        "type": "ping"
+      }
+    },
+    {
+      "ms": 6590,
+      "from": "B",
+      "to": "app",
+      "channel": "socket",
+      "value": {
+        "type": "pong"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "case": "ticket",
+      "expected": "Only B's page receives the ticket, never the crossing number."
+    },
+    {
+      "case": "first receipt lost",
+      "dropMs": [
+        1580
+      ],
+      "retryAtMs": 4570,
+      "firstOnNewConnection": {
+        "type": "arrive",
+        "crossing": "q0Zt3mJt5m1yq3l0Jx9T4wq0Zt3mJt5m1yq3l0Jx9T4",
+        "attempt": 2
+      },
+      "expected": "Delay both goodbyes until the current connection confirms. Ignore moved on a replaced socket. Count one arrival."
+    },
+    {
+      "case": "all receipts lost",
+      "giveUpMs": 31570,
+      "expected": "Stay with A if possible. Ignore a confirmation at the deadline."
+    },
+    {
+      "case": "missing app consent",
+      "omitMs": [
+        530
+      ],
+      "expected": "No connection, entry message or game page for B."
+    }
+  ]
+}
